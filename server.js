@@ -6,6 +6,10 @@ import contactRoutes from "./routes/contactRoutes.js";
 dotenv.config();
 const app = express();
 
+app.get("/", (req, res) => {
+  res.send("AH Exports Backend is Live 🚀");
+});
+
 app.use(cors());
 app.use(express.json());
 
